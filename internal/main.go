@@ -109,7 +109,7 @@ var gophers = allGophers{
 	},
 	{
 		Name:        "cherry-gopher",
-		Displayname: "Cherry gopher",
+		Displayname: "Cherry Gopher",
 		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/cherry-gopher.png",
 	},
 	{
@@ -126,6 +126,11 @@ var gophers = allGophers{
 		Name:        "dr-who-gophers",
 		Displayname: "Dr Who",
 		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/dr-who-gophers.png",
+	},
+	{
+		Name:        "dr-who",
+		Displayname: "Dr Who v2",
+		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/dr-who.png",
 	},
 	{
 		Name:        "dumbledore",
@@ -155,7 +160,7 @@ var gophers = allGophers{
 	{
 		Name:        "gandalf",
 		Displayname: "Gandalf",
-		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/gandalf",
+		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/gandalf.png",
 	},
 	{
 		Name:        "gladiator-gopher",
@@ -168,9 +173,9 @@ var gophers = allGophers{
 		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/gopher-dead.png",
 	},
 	{
-		Name:        "gopher johnny",
+		Name:        "gopher-johnny",
 		Displayname: "Gopher Johnny",
-		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/gopher-johnny",
+		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/gopher-johnny.jpg",
 	},
 	{
 		Name:        "gopher-open",
@@ -194,7 +199,7 @@ var gophers = allGophers{
 	},
 	{
 		Name:        "halloween-spider",
-		Displayname: "halloween spider.png",
+		Displayname: "Halloween Spider",
 		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/halloween-spider.png",
 	},
 	{
@@ -214,7 +219,7 @@ var gophers = allGophers{
 	},
 	{
 		Name:        "indiana-jones",
-		Displayname: "indiana jones.png",
+		Displayname: "Indiana Jones",
 		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/indiana-jones.png",
 	},
 	{
@@ -224,7 +229,7 @@ var gophers = allGophers{
 	},
 	{
 		Name:        "jurassic-park",
-		Displayname: "jurassic park",
+		Displayname: "Jurassic Park",
 		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/jurassic-park.png",
 	},
 	{
@@ -242,7 +247,6 @@ var gophers = allGophers{
 		Displayname: "Mac Gopher",
 		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/mac-gopher.png",
 	},
-
 	{
 		Name:        "mario-gopher",
 		Displayname: "Mario Gopher",
@@ -269,7 +273,7 @@ var gophers = allGophers{
 		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/paris-gopher.png",
 	},
 	{
-		Name:        "pere-fouras.png",
+		Name:        "pere-fouras",
 		Displayname: "Pere Fouras",
 		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/pere-fouras.png",
 	},
@@ -290,7 +294,7 @@ var gophers = allGophers{
 	},
 	{
 		Name:        "saved-by-the-bell",
-		Displayname: "saved by the bell",
+		Displayname: "Saved by the Bell",
 		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/saved-by-the-bell.png",
 	},
 	{
@@ -325,7 +329,7 @@ var gophers = allGophers{
 	},
 	{
 		Name:        "vampire-xmas",
-		Displayname: "vampire Xmas",
+		Displayname: "Vampire Xmas",
 		URL:         "https://raw.githubusercontent.com/scraly/gophers/main/vampire-xmas.png",
 	},
 	{
